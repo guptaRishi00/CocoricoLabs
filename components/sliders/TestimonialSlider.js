@@ -234,25 +234,25 @@ export const TestimonialsSlider5 = () => {
       {[
         {
           author: "assets/images/testimonials/author1.jpg",
-          text: "Travailler avec Ridda a été une véritable révolution pour notre présence sur les réseaux sociaux. Leur approche stratégique et leur souci du détail nous ont permis d’atteindre de nouveaux sommets.",
+          text: "Travailler avec CocoricoLabs a été une véritable révolution pour notre présence sur les réseaux sociaux. Leur approche stratégique et leur souci du détail nous ont permis d’atteindre de nouveaux sommets.",
           name: "Randall J. Ferguson",
           designation: "PDG & Fondateur",
         },
         {
           author: "assets/images/testimonials/author2.jpg",
-          text: "La collaboration avec Ridda a transformé notre visibilité en ligne. Leur méthodologie et leur rigueur nous ont aidés à réaliser nos objectifs plus rapidement.",
+          text: "La collaboration avec CocoricoLabs a transformé notre visibilité en ligne. Leur méthodologie et leur rigueur nous ont aidés à réaliser nos objectifs plus rapidement.",
           name: "Thomas L. Brinker",
           designation: "Directeur Senior",
         },
         {
           author: "assets/images/testimonials/author1.jpg",
-          text: "Grâce à Ridda, notre présence digitale a pris une nouvelle dimension. Leur expertise et leur attention aux détails font vraiment la différence.",
+          text: "Grâce à CocoricoLabs, notre présence digitale a pris une nouvelle dimension. Leur expertise et leur attention aux détails font vraiment la différence.",
           name: "Randall J. Ferguson",
           designation: "PDG & Fondateur",
         },
         {
           author: "assets/images/testimonials/author2.jpg",
-          text: "Ridda a amélioré notre communication digitale de manière significative. Leur accompagnement est structuré, efficace et très professionnel.",
+          text: "CocoricoLabs a amélioré notre communication digitale de manière significative. Leur accompagnement est structuré, efficace et très professionnel.",
           name: "Thomas L. Brinker",
           designation: "Directeur Senior",
         },

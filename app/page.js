@@ -320,7 +320,7 @@ const page = () => {
               >
                 <div className="logo pb-25 rpb-55">
                   <Link href="/">
-                    <img src="assets/images/logos/logo-footer.png" alt="Logo" />
+                    <img src="/logo.svg" alt="Logo" />
                   </Link>
                 </div>
                 <h4>
@@ -681,8 +681,8 @@ const page = () => {
       </section> */}
       {/* Integrations Area end */}
       {/* Pricing Area start */}
-      <div className="integrations-area pt-100 rpt-70 pb-210 rpb-130 rel z-1"></div>
-      <Priceing />
+      <div className="integrations-area pt-100 rpt-70 pb-20 rpb-130 rel z-1"></div>
+      {/* <Priceing /> */}
       {/* Pricing Area end */}
       {/* Testimonials Area Start */}
       <section
