@@ -641,7 +641,7 @@ const Footer5 = () => {
                   <a href="mailto:support@gmail.com">CocoricoLabs@gmail.com</a>
                 </h2>
               </div>
-              <div className="social-style-two mt-10">
+              {/* <div className="social-style-two mt-10">
                 <Link href="contact">
                   <i className="fab fa-facebook-f" />
                 </Link>
@@ -657,7 +657,7 @@ const Footer5 = () => {
                 <Link href="contact">
                   <i className="fab fa-linkedin-in" />
                 </Link>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

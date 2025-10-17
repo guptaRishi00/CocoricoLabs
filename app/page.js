@@ -969,7 +969,7 @@ const page = () => {
                 <div className="logo">
                   <Link href="/">
                     <img
-                      src="assets/images/logos/logo-two-white.png"
+                      src="/logo.svg"
                       alt="Logo"
                       data-aos="zoom-in"
                       data-aos-duration={1500}
