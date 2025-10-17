@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/index5-onepage/page": "app/index5-onepage/page.js",
+  "/project-details/page": "app/project-details/page.js",
+  "/contact/page": "app/contact/page.js"
+}
