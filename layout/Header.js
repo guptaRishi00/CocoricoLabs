@@ -20,14 +20,14 @@ const Header = ({ header, menus }) => {
 };
 export default Header;
 
-const Menu = ({ logo = "assets/images/logos/logo.png", menus }) => {
+const Menu = ({ logo = "/logo.svg", menus }) => {
   return (
     <nav className="main-menu navbar-expand-lg">
       <Accordion>
         <div className="navbar-header rpy-10">
           <div className="mobile-logo">
             <Link href="/">
-              <img src="/logo2.svg" alt="Logo" title="Logo" />
+              <img src={logo} alt="Logo" title="Logo" />
             </Link>
           </div>
           {/* Toggle Button */}
@@ -390,9 +390,14 @@ const Header5 = ({ menus }) => {
         <div className="container-fluid clearfix">
           <div className="header-inner rel d-flex align-items-center">
             <div className="logo-outer">
-              <div className="logo">
+              <div className="logo ">
                 <Link href="/">
-                  <img src="/logo2.svg" alt="Logo" title="Logo" />
+                  <img
+                    src="/logo.svg"
+                    alt="Logo"
+                    title="Logo"
+                    style={{ width: "200px" }}
+                  />
                 </Link>
               </div>
             </div>
