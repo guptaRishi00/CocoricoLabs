@@ -367,18 +367,18 @@ const page = () => {
               <div className="why-choose-us-content-five rmb-55">
                 <div className="section-title mb-50 rmb-30">
                   <span className="subtitle color-primary mt-10 mb-15">
-                    Pourquoi choisir CocoricoLabs
+                    Pourquoi nous?
                   </span>
                   <h2>
-                    Les gens Pourquoi choisir notre équipe et travailler
-                    ensemble
+                    Parce que nous sommes les rares à faire ce que nous
+                    proposons.
                   </h2>
                 </div>
                 <hr className="mb-50 rmb-30" />
                 <p>
                   Nous codons méticuleusement chaque thème pour garantir qu'il
                   est réactif, optimisé pour le référencement et la vitesse,
-                  offrant une expérience utilisateur transparente.
+                  offrant une expérience utilisateur transparente
                 </p>
               </div>
             </div>
@@ -410,18 +410,19 @@ const page = () => {
               data-aos-duration={1500}
               data-aos-offset={50}
             >
-              <div className="service-two-item style-two hover-two">
+              <div
+                className="service-two-item style-two hover-two"
+                style={{ height: "430px" }}
+              >
                 <div className="icon">
                   <i className="flaticon-leadership" />
                 </div>
                 <h6>
-                  <Link href="service-details">
-                    Facturation et conformité en français
-                  </Link>
+                  <Link href="service-details">Facturation et conformité</Link>
                 </h6>
                 <p>
-                  Collaborez avec une SASU française pour une conformité légale
-                  et comptable garantie (TVA, SIRET).
+                  Collaborez avec une structure française pour la conformité
+                  légale
                 </p>
               </div>
             </div>
@@ -488,26 +489,6 @@ const page = () => {
                   Bénéficiez d'une propriété totale avec des livrables complets,
                   y compris tout le code source, les informations d'accès et une
                   documentation claire.
-                </p>
-              </div>
-            </div>
-            <div
-              className="col-xl-3 col-lg-4 col-md-6"
-              data-aos="flip-right"
-              data-aos-duration={1500}
-              data-aos-offset={50}
-            >
-              <div className="service-two-item style-two hover-two">
-                <div className="icon">
-                  <i className="flaticon-customer-support" />
-                </div>
-                <h6>
-                  <Link href="service-details">Suivi et support</Link>
-                </h6>
-                <p>
-                  Comptez sur nous après le lancement. Nous vous offrons un
-                  support dédié et continu, et devenons votre partenaire
-                  technique à long terme.
                 </p>
               </div>
             </div>

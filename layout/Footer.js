@@ -638,7 +638,9 @@ const Footer5 = () => {
               <p>Contactez notre équipe</p>
               <div className="section-title">
                 <h2>
-                  <a href="mailto:support@gmail.com">CocoricoLabs@gmail.com</a>
+                  <a href="mailto:bonjour@cocoricolabs.fr">
+                    bonjour@cocoricolabs.fr
+                  </a>
                 </h2>
               </div>
               {/* <div className="social-style-two mt-10">
